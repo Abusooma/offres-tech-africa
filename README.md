@@ -6,7 +6,7 @@
 
 Les postes en informatique, data, développement, GIS et statistiques publiés en Afrique par l'ONU, l'UNESCO, l'Union africaine et la Banque africaine de développement. La page est mise à jour chaque matin.
 
-**11 offres ouvertes · 3 pays · 0 nouvelle aujourd'hui** · mise à jour le 30 novembre 2026
+**11 offres ouvertes · 3 pays · 0 nouvelle aujourd'hui** · mise à jour le 1er décembre 2026
 
 > Source indisponible aujourd'hui : Banque africaine de développement. Les offres déjà connues restent affichées jusqu'à leur clôture.
 
@@ -16,15 +16,16 @@ Pays : [Kenya (8)](#kenya) · [Abyei (2)](#abyei) · [RD Congo (1)](#rd-congo)
 
 | Poste | Organisation | Lieu | Clôture |
 |---|---|---|---|
-| [Senior Consultant: Scientific Assessment and Expert Group Coordination on the Environmental Sustainability of Artificial Intelligence](https://careers.un.org/jobSearchDescription/288720?language=en) | PNUE | Nairobi, Kenya | **1er déc. 2026, demain** |
-| [Software Application Developer](https://careers.un.org/jobSearchDescription/288576?language=en) | PNUE | Nairobi, Kenya | **1er déc. 2026, demain** |
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289094?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | **2 déc. 2026, dans 2 jours** |
-| [GEOSPATIAL INFORMATION OFFICER (TJO)](https://careers.un.org/jobSearchDescription/289115?language=en) | HCDH | Kinshasa, RD Congo | 3 déc. 2026, dans 3 jours |
-| [Digital Skills Programme Consultant](https://careers.un.org/jobSearchDescription/288744?language=en) | PNUE | Nairobi, Kenya | 3 déc. 2026, dans 3 jours |
-| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/288799?language=en) | PNUE | Nairobi, Kenya | 4 déc. 2026, dans 4 jours |
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289223?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | 5 déc. 2026, dans 5 jours |
-| [Charging Infrastructure & Transport Data Consultant](https://careers.un.org/jobSearchDescription/289005?language=en) | PNUE | Nairobi, Kenya | 5 déc. 2026, dans 5 jours |
-| [Scientific Coordinator Consultant of the Local2030 Knowledge and Scientific Network](https://careers.un.org/jobSearchDescription/287101?language=en) | ONU-Habitat | Nairobi, Kenya | 6 déc. 2026, dans 6 jours |
+| [Senior Consultant: Scientific Assessment and Expert Group Coordination on the Environmental Sustainability of Artificial Intelligence](https://careers.un.org/jobSearchDescription/288720?language=en) | PNUE | Nairobi, Kenya | **1er déc. 2026, dernier jour** |
+| [Software Application Developer](https://careers.un.org/jobSearchDescription/288576?language=en) | PNUE | Nairobi, Kenya | **1er déc. 2026, dernier jour** |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289094?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | **2 déc. 2026, demain** |
+| [GEOSPATIAL INFORMATION OFFICER (TJO)](https://careers.un.org/jobSearchDescription/289115?language=en) | HCDH | Kinshasa, RD Congo | **3 déc. 2026, dans 2 jours** |
+| [Digital Skills Programme Consultant](https://careers.un.org/jobSearchDescription/288744?language=en) | PNUE | Nairobi, Kenya | **3 déc. 2026, dans 2 jours** |
+| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/288799?language=en) | PNUE | Nairobi, Kenya | 4 déc. 2026, dans 3 jours |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289223?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | 5 déc. 2026, dans 4 jours |
+| [Charging Infrastructure & Transport Data Consultant](https://careers.un.org/jobSearchDescription/289005?language=en) | PNUE | Nairobi, Kenya | 5 déc. 2026, dans 4 jours |
+| [Scientific Coordinator Consultant of the Local2030 Knowledge and Scientific Network](https://careers.un.org/jobSearchDescription/287101?language=en) | ONU-Habitat | Nairobi, Kenya | 6 déc. 2026, dans 5 jours |
+| [Information Technology Services Consultant](https://careers.un.org/jobSearchDescription/289191?language=en) | PNUE | Nairobi, Kenya | 8 déc. 2026, dans 7 jours |
 
 ## Toutes les offres
 
@@ -34,14 +35,14 @@ Pays : [Kenya (8)](#kenya) · [Abyei (2)](#abyei) · [RD Congo (1)](#rd-congo)
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [Senior Consultant: Scientific Assessment and Expert Group Coordination on the Environmental Sustainability of Artificial Intelligence](https://careers.un.org/jobSearchDescription/288720?language=en) | PNUE | Nairobi | Consultant | **1er déc. 2026, demain** |
-| [Software Application Developer](https://careers.un.org/jobSearchDescription/288576?language=en) | PNUE | Nairobi | Consultant | **1er déc. 2026, demain** |
-| [Digital Skills Programme Consultant](https://careers.un.org/jobSearchDescription/288744?language=en) | PNUE | Nairobi | Consultant | 3 déc. 2026, dans 3 jours |
-| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/288799?language=en) | PNUE | Nairobi | Consultant | 4 déc. 2026, dans 4 jours |
-| [Charging Infrastructure & Transport Data Consultant](https://careers.un.org/jobSearchDescription/289005?language=en) | PNUE | Nairobi | Consultant | 5 déc. 2026, dans 5 jours |
-| [Scientific Coordinator Consultant of the Local2030 Knowledge and Scientific Network](https://careers.un.org/jobSearchDescription/287101?language=en) | ONU-Habitat | Nairobi | Consultant | 6 déc. 2026, dans 6 jours |
-| [Information Technology Services Consultant](https://careers.un.org/jobSearchDescription/289191?language=en) | PNUE | Nairobi | Consultant | 8 déc. 2026, dans 8 jours |
-| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi | Professionnel (P-4) | 13 déc. 2026, dans 13 jours |
+| [Senior Consultant: Scientific Assessment and Expert Group Coordination on the Environmental Sustainability of Artificial Intelligence](https://careers.un.org/jobSearchDescription/288720?language=en) | PNUE | Nairobi | Consultant | **1er déc. 2026, dernier jour** |
+| [Software Application Developer](https://careers.un.org/jobSearchDescription/288576?language=en) | PNUE | Nairobi | Consultant | **1er déc. 2026, dernier jour** |
+| [Digital Skills Programme Consultant](https://careers.un.org/jobSearchDescription/288744?language=en) | PNUE | Nairobi | Consultant | **3 déc. 2026, dans 2 jours** |
+| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/288799?language=en) | PNUE | Nairobi | Consultant | 4 déc. 2026, dans 3 jours |
+| [Charging Infrastructure & Transport Data Consultant](https://careers.un.org/jobSearchDescription/289005?language=en) | PNUE | Nairobi | Consultant | 5 déc. 2026, dans 4 jours |
+| [Scientific Coordinator Consultant of the Local2030 Knowledge and Scientific Network](https://careers.un.org/jobSearchDescription/287101?language=en) | ONU-Habitat | Nairobi | Consultant | 6 déc. 2026, dans 5 jours |
+| [Information Technology Services Consultant](https://careers.un.org/jobSearchDescription/289191?language=en) | PNUE | Nairobi | Consultant | 8 déc. 2026, dans 7 jours |
+| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi | Professionnel (P-4) | 13 déc. 2026, dans 12 jours |
 
 [Retour en haut](#haut)
 
@@ -51,8 +52,8 @@ Pays : [Kenya (8)](#kenya) · [Abyei (2)](#abyei) · [RD Congo (1)](#rd-congo)
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289094?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | **2 déc. 2026, dans 2 jours** |
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289223?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | 5 déc. 2026, dans 5 jours |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289094?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | **2 déc. 2026, demain** |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289223?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | 5 déc. 2026, dans 4 jours |
 
 [Retour en haut](#haut)
 
@@ -62,7 +63,7 @@ Pays : [Kenya (8)](#kenya) · [Abyei (2)](#abyei) · [RD Congo (1)](#rd-congo)
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [GEOSPATIAL INFORMATION OFFICER (TJO)](https://careers.un.org/jobSearchDescription/289115?language=en) | HCDH | Kinshasa | Professionnel (P-3) | 3 déc. 2026, dans 3 jours |
+| [GEOSPATIAL INFORMATION OFFICER (TJO)](https://careers.un.org/jobSearchDescription/289115?language=en) | HCDH | Kinshasa | Professionnel (P-3) | **3 déc. 2026, dans 2 jours** |
 
 [Retour en haut](#haut)
 
@@ -91,11 +92,11 @@ pie showData
 
 ```mermaid
 xychart-beta
-    title "Évolution sur les 9 derniers jours"
-    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11"]
+    title "Évolution sur les 10 derniers jours"
+    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12"]
     y-axis "Offres" 0 --> 14
-    line [7, 9, 8, 10, 10, 11, 11, 13, 11]
-    bar [0, 2, 1, 2, 1, 1, 0, 2, 0]
+    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11]
+    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0]
 ```
 
 _Courbe : offres ouvertes. Barres : nouvelles offres du jour._
