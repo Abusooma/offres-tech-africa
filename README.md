@@ -6,26 +6,25 @@
 
 Les postes en informatique, data, développement, GIS et statistiques publiés en Afrique par l'ONU, l'UNESCO, l'Union africaine et la Banque africaine de développement. La page est mise à jour chaque matin.
 
-**12 offres ouvertes · 2 pays · 0 nouvelle aujourd'hui** · mise à jour le 4 décembre 2026
+**11 offres ouvertes · 2 pays · 0 nouvelle aujourd'hui** · mise à jour le 5 décembre 2026
 
 > Source indisponible aujourd'hui : Banque africaine de développement. Les offres déjà connues restent affichées jusqu'à leur clôture.
 
-Pays : [Kenya (8)](#kenya) · [Abyei (4)](#abyei)
+Pays : [Kenya (7)](#kenya) · [Abyei (4)](#abyei)
 
 ## Ferment dans les 7 prochains jours
 
 | Poste | Organisation | Lieu | Clôture |
 |---|---|---|---|
-| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/288799?language=en) | PNUE | Nairobi, Kenya | **4 déc. 2026, dernier jour** |
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289223?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | **5 déc. 2026, demain** |
-| [Charging Infrastructure & Transport Data Consultant](https://careers.un.org/jobSearchDescription/289005?language=en) | PNUE | Nairobi, Kenya | **5 déc. 2026, demain** |
-| [Scientific Coordinator Consultant of the Local2030 Knowledge and Scientific Network](https://careers.un.org/jobSearchDescription/287101?language=en) | ONU-Habitat | Nairobi, Kenya | **6 déc. 2026, dans 2 jours** |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/289483?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | 7 déc. 2026, dans 3 jours |
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289479?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | 7 déc. 2026, dans 3 jours |
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289474?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | 7 déc. 2026, dans 3 jours |
-| [Information Technology Services Consultant](https://careers.un.org/jobSearchDescription/289191?language=en) | PNUE | Nairobi, Kenya | 8 déc. 2026, dans 4 jours |
-| [Information Technology Support Associate](https://careers.un.org/jobSearchDescription/289410?language=en) | PNUE | Nairobi, Kenya | 9 déc. 2026, dans 5 jours |
-| [Data Analysis Consultant](https://careers.un.org/jobSearchDescription/289124?language=en) | PNUE | Nairobi, Kenya | 9 déc. 2026, dans 5 jours |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289223?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | **5 déc. 2026, dernier jour** |
+| [Charging Infrastructure & Transport Data Consultant](https://careers.un.org/jobSearchDescription/289005?language=en) | PNUE | Nairobi, Kenya | **5 déc. 2026, dernier jour** |
+| [Scientific Coordinator Consultant of the Local2030 Knowledge and Scientific Network](https://careers.un.org/jobSearchDescription/287101?language=en) | ONU-Habitat | Nairobi, Kenya | **6 déc. 2026, demain** |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/289483?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | **7 déc. 2026, dans 2 jours** |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289479?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | **7 déc. 2026, dans 2 jours** |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289474?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei, Abyei | **7 déc. 2026, dans 2 jours** |
+| [Information Technology Services Consultant](https://careers.un.org/jobSearchDescription/289191?language=en) | PNUE | Nairobi, Kenya | 8 déc. 2026, dans 3 jours |
+| [Information Technology Support Associate](https://careers.un.org/jobSearchDescription/289410?language=en) | PNUE | Nairobi, Kenya | 9 déc. 2026, dans 4 jours |
+| [Data Analysis Consultant](https://careers.un.org/jobSearchDescription/289124?language=en) | PNUE | Nairobi, Kenya | 9 déc. 2026, dans 4 jours |
 
 ## Toutes les offres
 
@@ -35,14 +34,13 @@ Pays : [Kenya (8)](#kenya) · [Abyei (4)](#abyei)
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/288799?language=en) | PNUE | Nairobi | Consultant | **4 déc. 2026, dernier jour** |
-| [Charging Infrastructure & Transport Data Consultant](https://careers.un.org/jobSearchDescription/289005?language=en) | PNUE | Nairobi | Consultant | **5 déc. 2026, demain** |
-| [Scientific Coordinator Consultant of the Local2030 Knowledge and Scientific Network](https://careers.un.org/jobSearchDescription/287101?language=en) | ONU-Habitat | Nairobi | Consultant | **6 déc. 2026, dans 2 jours** |
-| [Information Technology Services Consultant](https://careers.un.org/jobSearchDescription/289191?language=en) | PNUE | Nairobi | Consultant | 8 déc. 2026, dans 4 jours |
-| [Information Technology Support Associate](https://careers.un.org/jobSearchDescription/289410?language=en) | PNUE | Nairobi | Consultant | 9 déc. 2026, dans 5 jours |
-| [Data Analysis Consultant](https://careers.un.org/jobSearchDescription/289124?language=en) | PNUE | Nairobi | Consultant | 9 déc. 2026, dans 5 jours |
-| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi | Professionnel (P-4) | 13 déc. 2026, dans 9 jours |
-| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi | Consultant | 20 déc. 2026, dans 16 jours |
+| [Charging Infrastructure & Transport Data Consultant](https://careers.un.org/jobSearchDescription/289005?language=en) | PNUE | Nairobi | Consultant | **5 déc. 2026, dernier jour** |
+| [Scientific Coordinator Consultant of the Local2030 Knowledge and Scientific Network](https://careers.un.org/jobSearchDescription/287101?language=en) | ONU-Habitat | Nairobi | Consultant | **6 déc. 2026, demain** |
+| [Information Technology Services Consultant](https://careers.un.org/jobSearchDescription/289191?language=en) | PNUE | Nairobi | Consultant | 8 déc. 2026, dans 3 jours |
+| [Information Technology Support Associate](https://careers.un.org/jobSearchDescription/289410?language=en) | PNUE | Nairobi | Consultant | 9 déc. 2026, dans 4 jours |
+| [Data Analysis Consultant](https://careers.un.org/jobSearchDescription/289124?language=en) | PNUE | Nairobi | Consultant | 9 déc. 2026, dans 4 jours |
+| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi | Professionnel (P-4) | 13 déc. 2026, dans 8 jours |
+| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi | Consultant | 20 déc. 2026, dans 15 jours |
 
 [Retour en haut](#haut)
 
@@ -52,10 +50,10 @@ Pays : [Kenya (8)](#kenya) · [Abyei (4)](#abyei)
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289223?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | **5 déc. 2026, demain** |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/289483?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | 7 déc. 2026, dans 3 jours |
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289479?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | 7 déc. 2026, dans 3 jours |
-| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289474?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-4) | 7 déc. 2026, dans 3 jours |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289223?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | **5 déc. 2026, dernier jour** |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/289483?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | **7 déc. 2026, dans 2 jours** |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289479?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-5) | **7 déc. 2026, dans 2 jours** |
+| [INFORMATION SYSTEMS ASSISTANT](https://careers.un.org/jobSearchDescription/289474?language=en) | United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) | Abyei | Services généraux (G-4) | **7 déc. 2026, dans 2 jours** |
 
 [Retour en haut](#haut)
 
@@ -68,14 +66,14 @@ Pays : [Kenya (8)](#kenya) · [Abyei (4)](#abyei)
 xychart-beta
     title "Offres ouvertes par pays"
     x-axis ["Kenya", "Abyei"]
-    y-axis "Offres" 0 --> 9
-    bar [8, 4]
+    y-axis "Offres" 0 --> 8
+    bar [7, 4]
 ```
 
 ```mermaid
 pie showData
     title "Offres ouvertes par organisation"
-    "PNUE" : 6
+    "PNUE" : 5
     "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)" : 4
     "ONU-Habitat" : 1
     "BSCI" : 1
@@ -83,11 +81,11 @@ pie showData
 
 ```mermaid
 xychart-beta
-    title "Évolution sur les 13 derniers jours"
-    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12"]
+    title "Évolution sur les 14 derniers jours"
+    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12"]
     y-axis "Offres" 0 --> 15
-    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11, 14, 14, 12]
-    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0, 5, 1, 0]
+    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11, 14, 14, 12, 11]
+    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0, 5, 1, 0, 0]
 ```
 
 _Courbe : offres ouvertes. Barres : nouvelles offres du jour._
