@@ -6,7 +6,7 @@
 
 Les postes en informatique, data, développement, GIS et statistiques publiés en Afrique par l'ONU, l'UNESCO, l'Union africaine et la Banque africaine de développement. La page est mise à jour chaque matin.
 
-**4 offres ouvertes · 1 pays · 0 nouvelle aujourd'hui** · mise à jour le 9 décembre 2026
+**4 offres ouvertes · 1 pays · 2 nouvelles aujourd'hui** · mise à jour le 10 décembre 2026
 
 > Source indisponible aujourd'hui : Banque africaine de développement. Les offres déjà connues restent affichées jusqu'à leur clôture.
 
@@ -16,9 +16,9 @@ Pays : [Kenya (4)](#kenya)
 
 | Poste | Organisation | Lieu | Clôture |
 |---|---|---|---|
-| [Information Technology Support Associate](https://careers.un.org/jobSearchDescription/289410?language=en) | PNUE | Nairobi, Kenya | **9 déc. 2026, dernier jour** |
-| [Data Analysis Consultant](https://careers.un.org/jobSearchDescription/289124?language=en) | PNUE | Nairobi, Kenya | **9 déc. 2026, dernier jour** |
-| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi, Kenya | 13 déc. 2026, dans 4 jours |
+| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi, Kenya | 13 déc. 2026, dans 3 jours |
+| [Communications and Media Strategy Consultant](https://careers.un.org/jobSearchDescription/289911?language=en) *(nouveau)* | ONUN | Nairobi, Kenya | 15 déc. 2026, dans 5 jours |
+| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) *(nouveau)* | ONU-Habitat | Nairobi, Kenya | 17 déc. 2026, dans 7 jours |
 
 ## Toutes les offres
 
@@ -28,10 +28,10 @@ Pays : [Kenya (4)](#kenya)
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [Information Technology Support Associate](https://careers.un.org/jobSearchDescription/289410?language=en) | PNUE | Nairobi | Consultant | **9 déc. 2026, dernier jour** |
-| [Data Analysis Consultant](https://careers.un.org/jobSearchDescription/289124?language=en) | PNUE | Nairobi | Consultant | **9 déc. 2026, dernier jour** |
-| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi | Professionnel (P-4) | 13 déc. 2026, dans 4 jours |
-| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi | Consultant | 20 déc. 2026, dans 11 jours |
+| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi | Professionnel (P-4) | 13 déc. 2026, dans 3 jours |
+| [Communications and Media Strategy Consultant](https://careers.un.org/jobSearchDescription/289911?language=en) *(nouveau)* | ONUN | Nairobi | Consultant | 15 déc. 2026, dans 5 jours |
+| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) *(nouveau)* | ONU-Habitat | Nairobi | Consultant | 17 déc. 2026, dans 7 jours |
+| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi | Consultant | 20 déc. 2026, dans 10 jours |
 
 [Retour en haut](#haut)
 
@@ -51,17 +51,19 @@ xychart-beta
 ```mermaid
 pie showData
     title "Offres ouvertes par organisation"
-    "PNUE" : 3
+    "PNUE" : 1
     "BSCI" : 1
+    "ONU-Habitat" : 1
+    "ONUN" : 1
 ```
 
 ```mermaid
 xychart-beta
-    title "Évolution sur les 18 derniers jours"
-    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12"]
+    title "Évolution sur les 19 derniers jours"
+    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12"]
     y-axis "Offres" 0 --> 15
-    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11, 14, 14, 12, 11, 9, 8, 5, 4]
-    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0]
+    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11, 14, 14, 12, 11, 9, 8, 5, 4, 4]
+    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 2]
 ```
 
 _Courbe : offres ouvertes. Barres : nouvelles offres du jour._
