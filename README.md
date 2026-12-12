@@ -6,20 +6,20 @@
 
 Les postes en informatique, data, développement, GIS et statistiques publiés en Afrique par l'ONU, l'UNESCO, l'Union africaine et la Banque africaine de développement. La page est mise à jour chaque matin.
 
-**8 offres ouvertes · 3 pays · 4 nouvelles aujourd'hui** · mise à jour le 11 décembre 2026
+**9 offres ouvertes · 3 pays · 1 nouvelle aujourd'hui** · mise à jour le 12 décembre 2026
 
 > Source indisponible aujourd'hui : Banque africaine de développement. Les offres déjà connues restent affichées jusqu'à leur clôture.
 
-Pays : [Kenya (5)](#kenya) · [RD Congo (2)](#rd-congo) · [Éthiopie (1)](#ethiopie)
+Pays : [Kenya (5)](#kenya) · [RD Congo (3)](#rd-congo) · [Éthiopie (1)](#ethiopie)
 
 ## Ferment dans les 7 prochains jours
 
 | Poste | Organisation | Lieu | Clôture |
 |---|---|---|---|
-| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi, Kenya | **13 déc. 2026, dans 2 jours** |
-| [Communications and Media Strategy Consultant](https://careers.un.org/jobSearchDescription/289911?language=en) | ONUN | Nairobi, Kenya | 15 déc. 2026, dans 4 jours |
-| [ICT support in IT Network maintenance and upgrade works](https://careers.un.org/jobSearchDescription/289733?language=en) *(nouveau)* | CEA | Addis Ababa, Éthiopie | 16 déc. 2026, dans 5 jours |
-| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) | ONU-Habitat | Nairobi, Kenya | 17 déc. 2026, dans 6 jours |
+| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi, Kenya | **13 déc. 2026, demain** |
+| [Communications and Media Strategy Consultant](https://careers.un.org/jobSearchDescription/289911?language=en) | ONUN | Nairobi, Kenya | 15 déc. 2026, dans 3 jours |
+| [ICT support in IT Network maintenance and upgrade works](https://careers.un.org/jobSearchDescription/289733?language=en) | CEA | Addis Ababa, Éthiopie | 16 déc. 2026, dans 4 jours |
+| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) | ONU-Habitat | Nairobi, Kenya | 17 déc. 2026, dans 5 jours |
 
 ## Toutes les offres
 
@@ -29,11 +29,11 @@ Pays : [Kenya (5)](#kenya) · [RD Congo (2)](#rd-congo) · [Éthiopie (1)](#ethi
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi | Professionnel (P-4) | **13 déc. 2026, dans 2 jours** |
-| [Communications and Media Strategy Consultant](https://careers.un.org/jobSearchDescription/289911?language=en) | ONUN | Nairobi | Consultant | 15 déc. 2026, dans 4 jours |
-| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) | ONU-Habitat | Nairobi | Consultant | 17 déc. 2026, dans 6 jours |
-| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi | Consultant | 20 déc. 2026, dans 9 jours |
-| [Geospatial Data Analysis Assistant](https://careers.un.org/jobSearchDescription/290013?language=en) *(nouveau)* | ONU-Habitat | Nairobi | Consultant | 20 déc. 2026, dans 9 jours |
+| [DIGITAL FORENSIC INVESTIGATOR](https://careers.un.org/jobSearchDescription/282126?language=en) | BSCI | Nairobi | Professionnel (P-4) | **13 déc. 2026, demain** |
+| [Communications and Media Strategy Consultant](https://careers.un.org/jobSearchDescription/289911?language=en) | ONUN | Nairobi | Consultant | 15 déc. 2026, dans 3 jours |
+| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) | ONU-Habitat | Nairobi | Consultant | 17 déc. 2026, dans 5 jours |
+| [Geospatial Data Analysis Assistant](https://careers.un.org/jobSearchDescription/290013?language=en) | ONU-Habitat | Nairobi | Consultant | 20 déc. 2026, dans 8 jours |
+| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi | Consultant | 20 déc. 2026, dans 8 jours |
 
 [Retour en haut](#haut)
 
@@ -43,8 +43,9 @@ Pays : [Kenya (5)](#kenya) · [RD Congo (2)](#rd-congo) · [Éthiopie (1)](#ethi
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290199?language=en) *(nouveau)* | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Service mobile (FS-5) | 24 déc. 2026, dans 13 jours |
-| [INFORMATION MANAGEMENT OFFICER](https://careers.un.org/jobSearchDescription/290186?language=en) *(nouveau)* | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | 24 déc. 2026, dans 13 jours |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290199?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Service mobile (FS-5) | 24 déc. 2026, dans 12 jours |
+| [INFORMATION MANAGEMENT OFFICER](https://careers.un.org/jobSearchDescription/290186?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | 24 déc. 2026, dans 12 jours |
+| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290265?language=en) *(nouveau)* | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | 25 déc. 2026, dans 13 jours |
 
 [Retour en haut](#haut)
 
@@ -54,7 +55,7 @@ Pays : [Kenya (5)](#kenya) · [RD Congo (2)](#rd-congo) · [Éthiopie (1)](#ethi
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [ICT support in IT Network maintenance and upgrade works](https://careers.un.org/jobSearchDescription/289733?language=en) *(nouveau)* | CEA | Addis Ababa | Stage | 16 déc. 2026, dans 5 jours |
+| [ICT support in IT Network maintenance and upgrade works](https://careers.un.org/jobSearchDescription/289733?language=en) | CEA | Addis Ababa | Stage | 16 déc. 2026, dans 4 jours |
 
 [Retour en haut](#haut)
 
@@ -68,27 +69,27 @@ xychart-beta
     title "Offres ouvertes par pays"
     x-axis ["Kenya", "RD Congo", "Éthiopie"]
     y-axis "Offres" 0 --> 6
-    bar [5, 2, 1]
+    bar [5, 3, 1]
 ```
 
 ```mermaid
 pie showData
     title "Offres ouvertes par organisation"
+    "United Nations Organization Stabilization Mission in the Democratic Republic of Congo" : 3
     "ONU-Habitat" : 2
-    "United Nations Organization Stabilization Mission in the Democratic Republic of Congo" : 2
+    "CEA" : 1
     "ONUN" : 1
     "PNUE" : 1
     "BSCI" : 1
-    "CEA" : 1
 ```
 
 ```mermaid
 xychart-beta
-    title "Évolution sur les 20 derniers jours"
-    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12"]
+    title "Évolution sur les 21 derniers jours"
+    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12"]
     y-axis "Offres" 0 --> 15
-    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11, 14, 14, 12, 11, 9, 8, 5, 4, 4, 8]
-    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 2, 4]
+    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11, 14, 14, 12, 11, 9, 8, 5, 4, 4, 8, 9]
+    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 2, 4, 1]
 ```
 
 _Courbe : offres ouvertes. Barres : nouvelles offres du jour._
