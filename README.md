@@ -6,21 +6,23 @@
 
 Les postes en informatique, data, développement, GIS et statistiques publiés en Afrique par l'ONU, l'UNESCO, l'Union africaine et la Banque africaine de développement. La page est mise à jour chaque matin.
 
-**10 offres ouvertes · 3 pays · 1 nouvelle aujourd'hui** · mise à jour le 16 décembre 2026
+**11 offres ouvertes · 2 pays · 2 nouvelles aujourd'hui** · mise à jour le 17 décembre 2026
 
 > Source indisponible aujourd'hui : Banque africaine de développement. Les offres déjà connues restent affichées jusqu'à leur clôture.
 
-Pays : [RD Congo (5)](#rd-congo) · [Kenya (4)](#kenya) · [Éthiopie (1)](#ethiopie)
+Pays : [RD Congo (6)](#rd-congo) · [Kenya (5)](#kenya)
 
 ## Ferment dans les 7 prochains jours
 
 | Poste | Organisation | Lieu | Clôture |
 |---|---|---|---|
-| [ICT support in IT Network maintenance and upgrade works](https://careers.un.org/jobSearchDescription/289733?language=en) | CEA | Addis Ababa, Éthiopie | **16 déc. 2026, dernier jour** |
-| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) | ONU-Habitat | Nairobi, Kenya | **17 déc. 2026, demain** |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290393?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Goma, RD Congo | 20 déc. 2026, dans 4 jours |
-| [Geospatial Data Analysis Assistant](https://careers.un.org/jobSearchDescription/290013?language=en) | ONU-Habitat | Nairobi, Kenya | 20 déc. 2026, dans 4 jours |
-| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi, Kenya | 20 déc. 2026, dans 4 jours |
+| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) | ONU-Habitat | Nairobi, Kenya | **17 déc. 2026, dernier jour** |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290393?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Goma, RD Congo | 20 déc. 2026, dans 3 jours |
+| [Geospatial Data Analysis Assistant](https://careers.un.org/jobSearchDescription/290013?language=en) | ONU-Habitat | Nairobi, Kenya | 20 déc. 2026, dans 3 jours |
+| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi, Kenya | 20 déc. 2026, dans 3 jours |
+| [ASSOCIATE INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290491?language=en) *(nouveau)* | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa, RD Congo | 22 déc. 2026, dans 5 jours |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290199?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa, RD Congo | 24 déc. 2026, dans 7 jours |
+| [INFORMATION MANAGEMENT OFFICER](https://careers.un.org/jobSearchDescription/290186?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa, RD Congo | 24 déc. 2026, dans 7 jours |
 
 ## Toutes les offres
 
@@ -30,11 +32,12 @@ Pays : [RD Congo (5)](#rd-congo) · [Kenya (4)](#kenya) · [Éthiopie (1)](#ethi
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290393?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Goma | Services généraux (G-6) | 20 déc. 2026, dans 4 jours |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290199?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Service mobile (FS-5) | 24 déc. 2026, dans 8 jours |
-| [INFORMATION MANAGEMENT OFFICER](https://careers.un.org/jobSearchDescription/290186?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | 24 déc. 2026, dans 8 jours |
-| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290265?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | 25 déc. 2026, dans 9 jours |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290458?language=en) *(nouveau)* | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Beni | Service mobile (FS-5) | 29 déc. 2026, dans 13 jours |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290393?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Goma | Services généraux (G-6) | 20 déc. 2026, dans 3 jours |
+| [ASSOCIATE INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290491?language=en) *(nouveau)* | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Administrateur national (NO-B) | 22 déc. 2026, dans 5 jours |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290199?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Service mobile (FS-5) | 24 déc. 2026, dans 7 jours |
+| [INFORMATION MANAGEMENT OFFICER](https://careers.un.org/jobSearchDescription/290186?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | 24 déc. 2026, dans 7 jours |
+| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290265?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | 25 déc. 2026, dans 8 jours |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290458?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Beni | Service mobile (FS-5) | 29 déc. 2026, dans 12 jours |
 
 [Retour en haut](#haut)
 
@@ -44,20 +47,11 @@ Pays : [RD Congo (5)](#rd-congo) · [Kenya (4)](#kenya) · [Éthiopie (1)](#ethi
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) | ONU-Habitat | Nairobi | Consultant | **17 déc. 2026, demain** |
-| [Geospatial Data Analysis Assistant](https://careers.un.org/jobSearchDescription/290013?language=en) | ONU-Habitat | Nairobi | Consultant | 20 déc. 2026, dans 4 jours |
-| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi | Consultant | 20 déc. 2026, dans 4 jours |
-| [INFORMATION TECHNOLOGY ASSISTANT](https://careers.un.org/jobSearchDescription/289472?language=en) | Department for General Assembly and Conference Management – DCS Nairobi | Nairobi | Services généraux (G-6) | 12 janv. 2027, dans 27 jours |
-
-[Retour en haut](#haut)
-
-<a name="ethiopie"></a>
-
-### Éthiopie
-
-| Poste | Organisation | Ville | Niveau | Clôture |
-|---|---|---|---|---|
-| [ICT support in IT Network maintenance and upgrade works](https://careers.un.org/jobSearchDescription/289733?language=en) | CEA | Addis Ababa | Stage | **16 déc. 2026, dernier jour** |
+| [Geospatial Data Analyst](https://careers.un.org/jobSearchDescription/290003?language=en) | ONU-Habitat | Nairobi | Consultant | **17 déc. 2026, dernier jour** |
+| [Geospatial Data Analysis Assistant](https://careers.un.org/jobSearchDescription/290013?language=en) | ONU-Habitat | Nairobi | Consultant | 20 déc. 2026, dans 3 jours |
+| [Strategic Information Management Consultant](https://careers.un.org/jobSearchDescription/289367?language=en) | PNUE | Nairobi | Consultant | 20 déc. 2026, dans 3 jours |
+| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/290471?language=en) *(nouveau)* | PNUE | Nairobi | Consultant | 25 déc. 2026, dans 8 jours |
+| [INFORMATION TECHNOLOGY ASSISTANT](https://careers.un.org/jobSearchDescription/289472?language=en) | Department for General Assembly and Conference Management – DCS Nairobi | Nairobi | Services généraux (G-6) | 12 janv. 2027, dans 26 jours |
 
 [Retour en haut](#haut)
 
@@ -69,28 +63,27 @@ Pays : [RD Congo (5)](#rd-congo) · [Kenya (4)](#kenya) · [Éthiopie (1)](#ethi
 ```mermaid
 xychart-beta
     title "Offres ouvertes par pays"
-    x-axis ["RD Congo", "Kenya", "Éthiopie"]
-    y-axis "Offres" 0 --> 6
-    bar [5, 4, 1]
+    x-axis ["RD Congo", "Kenya"]
+    y-axis "Offres" 0 --> 7
+    bar [6, 5]
 ```
 
 ```mermaid
 pie showData
     title "Offres ouvertes par organisation"
-    "United Nations Organization Stabilization Mission in the Democratic Republic of Congo" : 5
+    "United Nations Organization Stabilization Mission in the Democratic Republic of Congo" : 6
     "ONU-Habitat" : 2
+    "PNUE" : 2
     "Department for General Assembly and Conference Management – DCS Nairobi" : 1
-    "CEA" : 1
-    "PNUE" : 1
 ```
 
 ```mermaid
 xychart-beta
-    title "Évolution sur les 25 derniers jours"
-    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12", "15/12", "16/12"]
+    title "Évolution sur les 26 derniers jours"
+    x-axis ["22/11", "23/11", "24/11", "25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12", "15/12", "16/12", "17/12"]
     y-axis "Offres" 0 --> 15
-    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11, 14, 14, 12, 11, 9, 8, 5, 4, 4, 8, 9, 9, 8, 10, 10]
-    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 0, 2, 1]
+    line [7, 9, 8, 10, 10, 11, 11, 13, 11, 11, 14, 14, 12, 11, 9, 8, 5, 4, 4, 8, 9, 9, 8, 10, 10, 11]
+    bar [0, 2, 1, 2, 1, 1, 0, 2, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 0, 2, 1, 2]
 ```
 
 _Courbe : offres ouvertes. Barres : nouvelles offres du jour._
