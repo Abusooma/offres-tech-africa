@@ -6,24 +6,22 @@
 
 Les postes en informatique, data, développement, GIS et statistiques publiés en Afrique par l'ONU, l'UNESCO, l'Union africaine et la Banque africaine de développement. La page est mise à jour chaque matin.
 
-**10 offres ouvertes · 5 pays · 1 nouvelle aujourd'hui** · mise à jour le 24 décembre 2026
+**8 offres ouvertes · 4 pays · 1 nouvelle aujourd'hui** · mise à jour le 25 décembre 2026
 
 > Source indisponible aujourd'hui : Banque africaine de développement. Les offres déjà connues restent affichées jusqu'à leur clôture.
 
-Pays : [RD Congo (5)](#rd-congo) · [Kenya (2)](#kenya) · [Cap-Vert (1)](#cap-vert) · [Zambie (1)](#zambie) · [Éthiopie (1)](#ethiopie)
+Pays : [RD Congo (4)](#rd-congo) · [Kenya (2)](#kenya) · [Cap-Vert (1)](#cap-vert) · [Éthiopie (1)](#ethiopie)
 
 ## Ferment dans les 7 prochains jours
 
 | Poste | Organisation | Lieu | Clôture |
 |---|---|---|---|
-| [INFORMATION SYSTEMS OFFICER (Temporary Job Opening)](https://careers.un.org/jobSearchDescription/290716?language=en) | ASYCUDA Lusaka ZM | Lusaka, Zambie | **24 déc. 2026, dernier jour** |
-| [Information System Assistant - National Consultant](https://careers.un.org/jobSearchDescription/290171?language=en) | CEA | Addis Ababa, Éthiopie | **24 déc. 2026, dernier jour** |
-| [INFORMATION MANAGEMENT OFFICER](https://careers.un.org/jobSearchDescription/290186?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa, RD Congo | **24 déc. 2026, dernier jour** |
-| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/290471?language=en) | PNUE | Nairobi, Kenya | **25 déc. 2026, demain** |
-| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290265?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa, RD Congo | **25 déc. 2026, demain** |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290956?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa, RD Congo | 28 déc. 2026, dans 4 jours |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290458?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Beni, RD Congo | 29 déc. 2026, dans 5 jours |
-| [ASSOCIATE DATA SPECIALIST](https://careers.un.org/jobSearchDescription/291025?language=en) *(nouveau)* | Resident Coordinator System | Praia, Cap-Vert | 29 déc. 2026, dans 5 jours |
+| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/290471?language=en) | PNUE | Nairobi, Kenya | **25 déc. 2026, dernier jour** |
+| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290265?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa, RD Congo | **25 déc. 2026, dernier jour** |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290956?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa, RD Congo | 28 déc. 2026, dans 3 jours |
+| [ASSOCIATE DATA SPECIALIST](https://careers.un.org/jobSearchDescription/291025?language=en) | Resident Coordinator System | Praia, Cap-Vert | 29 déc. 2026, dans 4 jours |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290458?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Beni, RD Congo | 29 déc. 2026, dans 4 jours |
+| [Demography and Social Statistics Consultancy](https://careers.un.org/jobSearchDescription/289993?language=en) *(nouveau)* | CEA | Addis Ababa, Éthiopie | 30 déc. 2026, dans 5 jours |
 
 ## Toutes les offres
 
@@ -33,11 +31,10 @@ Pays : [RD Congo (5)](#rd-congo) · [Kenya (2)](#kenya) · [Cap-Vert (1)](#cap-v
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [INFORMATION MANAGEMENT OFFICER](https://careers.un.org/jobSearchDescription/290186?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | **24 déc. 2026, dernier jour** |
-| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290265?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | **25 déc. 2026, demain** |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290956?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Services généraux (G-6) | 28 déc. 2026, dans 4 jours |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290458?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Beni | Service mobile (FS-5) | 29 déc. 2026, dans 5 jours |
-| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/288163?language=en) | United Nations Conference on Trade and Development | Kinshasa | Professionnel (P-3) | 16 janv. 2027, dans 23 jours |
+| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/290265?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Professionnel (P-3) | **25 déc. 2026, dernier jour** |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290956?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Kinshasa | Services généraux (G-6) | 28 déc. 2026, dans 3 jours |
+| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290458?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Beni | Service mobile (FS-5) | 29 déc. 2026, dans 4 jours |
+| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/288163?language=en) | United Nations Conference on Trade and Development | Kinshasa | Professionnel (P-3) | 16 janv. 2027, dans 22 jours |
 
 [Retour en haut](#haut)
 
@@ -47,8 +44,8 @@ Pays : [RD Congo (5)](#rd-congo) · [Kenya (2)](#kenya) · [Cap-Vert (1)](#cap-v
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/290471?language=en) | PNUE | Nairobi | Consultant | **25 déc. 2026, demain** |
-| [INFORMATION TECHNOLOGY ASSISTANT](https://careers.un.org/jobSearchDescription/289472?language=en) | Department for General Assembly and Conference Management – DCS Nairobi | Nairobi | Services généraux (G-6) | 12 janv. 2027, dans 19 jours |
+| [Digital Policy and AI Consultant](https://careers.un.org/jobSearchDescription/290471?language=en) | PNUE | Nairobi | Consultant | **25 déc. 2026, dernier jour** |
+| [INFORMATION TECHNOLOGY ASSISTANT](https://careers.un.org/jobSearchDescription/289472?language=en) | Department for General Assembly and Conference Management – DCS Nairobi | Nairobi | Services généraux (G-6) | 12 janv. 2027, dans 18 jours |
 
 [Retour en haut](#haut)
 
@@ -58,17 +55,7 @@ Pays : [RD Congo (5)](#rd-congo) · [Kenya (2)](#kenya) · [Cap-Vert (1)](#cap-v
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [ASSOCIATE DATA SPECIALIST](https://careers.un.org/jobSearchDescription/291025?language=en) *(nouveau)* | Resident Coordinator System | Praia | Administrateur national (NO-B) | 29 déc. 2026, dans 5 jours |
-
-[Retour en haut](#haut)
-
-<a name="zambie"></a>
-
-### Zambie
-
-| Poste | Organisation | Ville | Niveau | Clôture |
-|---|---|---|---|---|
-| [INFORMATION SYSTEMS OFFICER (Temporary Job Opening)](https://careers.un.org/jobSearchDescription/290716?language=en) | ASYCUDA Lusaka ZM | Lusaka | Professionnel (P-3) | **24 déc. 2026, dernier jour** |
+| [ASSOCIATE DATA SPECIALIST](https://careers.un.org/jobSearchDescription/291025?language=en) | Resident Coordinator System | Praia | Administrateur national (NO-B) | 29 déc. 2026, dans 4 jours |
 
 [Retour en haut](#haut)
 
@@ -78,7 +65,7 @@ Pays : [RD Congo (5)](#rd-congo) · [Kenya (2)](#kenya) · [Cap-Vert (1)](#cap-v
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [Information System Assistant - National Consultant](https://careers.un.org/jobSearchDescription/290171?language=en) | CEA | Addis Ababa | Consultant | **24 déc. 2026, dernier jour** |
+| [Demography and Social Statistics Consultancy](https://careers.un.org/jobSearchDescription/289993?language=en) *(nouveau)* | CEA | Addis Ababa | Consultant | 30 déc. 2026, dans 5 jours |
 
 [Retour en haut](#haut)
 
@@ -90,30 +77,29 @@ Pays : [RD Congo (5)](#rd-congo) · [Kenya (2)](#kenya) · [Cap-Vert (1)](#cap-v
 ```mermaid
 xychart-beta
     title "Offres ouvertes par pays"
-    x-axis ["RD Congo", "Kenya", "Cap-Vert", "Zambie", "Éthiopie"]
-    y-axis "Offres" 0 --> 6
-    bar [5, 2, 1, 1, 1]
+    x-axis ["RD Congo", "Kenya", "Cap-Vert", "Éthiopie"]
+    y-axis "Offres" 0 --> 5
+    bar [4, 2, 1, 1]
 ```
 
 ```mermaid
 pie showData
     title "Offres ouvertes par organisation"
-    "United Nations Organization Stabilization Mission in the Democratic Republic of Congo" : 4
-    "ASYCUDA Lusaka ZM" : 1
+    "United Nations Organization Stabilization Mission in the Democratic Republic of Congo" : 3
+    "Resident Coordinator System" : 1
     "United Nations Conference on Trade and Development" : 1
-    "CEA" : 1
     "PNUE" : 1
     "Department for General Assembly and Conference Management – DCS Nairobi" : 1
-    "Resident Coordinator System" : 1
+    "CEA" : 1
 ```
 
 ```mermaid
 xychart-beta
     title "Évolution sur les 30 derniers jours"
-    x-axis ["25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12", "22/12", "23/12", "24/12"]
+    x-axis ["26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12", "22/12", "23/12", "24/12", "25/12"]
     y-axis "Offres" 0 --> 16
-    line [10, 10, 11, 11, 13, 11, 11, 14, 14, 12, 11, 9, 8, 5, 4, 4, 8, 9, 9, 8, 10, 10, 11, 13, 15, 15, 12, 11, 11, 10]
-    bar [2, 1, 1, 0, 2, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 0, 2, 1, 2, 3, 2, 0, 0, 0, 1, 1]
+    line [10, 11, 11, 13, 11, 11, 14, 14, 12, 11, 9, 8, 5, 4, 4, 8, 9, 9, 8, 10, 10, 11, 13, 15, 15, 12, 11, 11, 10, 8]
+    bar [1, 1, 0, 2, 0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 0, 2, 1, 2, 3, 2, 0, 0, 0, 1, 1, 1]
 ```
 
 _Courbe : offres ouvertes. Barres : nouvelles offres du jour._
