@@ -6,19 +6,17 @@
 
 Les postes en informatique, data, développement, GIS et statistiques publiés en Afrique par l'ONU, l'UNESCO, l'Union africaine et la Banque africaine de développement. La page est mise à jour chaque matin.
 
-**6 offres ouvertes · 4 pays · 0 nouvelle aujourd'hui** · mise à jour le 29 décembre 2026
+**4 offres ouvertes · 3 pays · 0 nouvelle aujourd'hui** · mise à jour le 30 décembre 2026
 
 > Source indisponible aujourd'hui : Banque africaine de développement. Les offres déjà connues restent affichées jusqu'à leur clôture.
 
-Pays : [Kenya (2)](#kenya) · [RD Congo (2)](#rd-congo) · [Cap-Vert (1)](#cap-vert) · [Éthiopie (1)](#ethiopie)
+Pays : [Kenya (2)](#kenya) · [RD Congo (1)](#rd-congo) · [Éthiopie (1)](#ethiopie)
 
 ## Ferment dans les 7 prochains jours
 
 | Poste | Organisation | Lieu | Clôture |
 |---|---|---|---|
-| [ASSOCIATE DATA SPECIALIST](https://careers.un.org/jobSearchDescription/291025?language=en) | Resident Coordinator System | Praia, Cap-Vert | **29 déc. 2026, dernier jour** |
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290458?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Beni, RD Congo | **29 déc. 2026, dernier jour** |
-| [Demography and Social Statistics Consultancy](https://careers.un.org/jobSearchDescription/289993?language=en) | CEA | Addis Ababa, Éthiopie | **30 déc. 2026, demain** |
+| [Demography and Social Statistics Consultancy](https://careers.un.org/jobSearchDescription/289993?language=en) | CEA | Addis Ababa, Éthiopie | **30 déc. 2026, dernier jour** |
 
 ## Toutes les offres
 
@@ -28,8 +26,8 @@ Pays : [Kenya (2)](#kenya) · [RD Congo (2)](#rd-congo) · [Cap-Vert (1)](#cap-v
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [Business Intelligence and Data Analytics Assistant](https://careers.un.org/jobSearchDescription/290898?language=en) | PNUE | Nairobi | Consultant | 7 janv. 2027, dans 9 jours |
-| [INFORMATION TECHNOLOGY ASSISTANT](https://careers.un.org/jobSearchDescription/289472?language=en) | Department for General Assembly and Conference Management – DCS Nairobi | Nairobi | Services généraux (G-6) | 12 janv. 2027, dans 14 jours |
+| [Business Intelligence and Data Analytics Assistant](https://careers.un.org/jobSearchDescription/290898?language=en) | PNUE | Nairobi | Consultant | 7 janv. 2027, dans 8 jours |
+| [INFORMATION TECHNOLOGY ASSISTANT](https://careers.un.org/jobSearchDescription/289472?language=en) | Department for General Assembly and Conference Management – DCS Nairobi | Nairobi | Services généraux (G-6) | 12 janv. 2027, dans 13 jours |
 
 [Retour en haut](#haut)
 
@@ -39,18 +37,7 @@ Pays : [Kenya (2)](#kenya) · [RD Congo (2)](#rd-congo) · [Cap-Vert (1)](#cap-v
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [TELECOMMUNICATIONS ASSISTANT](https://careers.un.org/jobSearchDescription/290458?language=en) | United Nations Organization Stabilization Mission in the Democratic Republic of Congo | Beni | Service mobile (FS-5) | **29 déc. 2026, dernier jour** |
-| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/288163?language=en) | United Nations Conference on Trade and Development | Kinshasa | Professionnel (P-3) | 16 janv. 2027, dans 18 jours |
-
-[Retour en haut](#haut)
-
-<a name="cap-vert"></a>
-
-### Cap-Vert
-
-| Poste | Organisation | Ville | Niveau | Clôture |
-|---|---|---|---|---|
-| [ASSOCIATE DATA SPECIALIST](https://careers.un.org/jobSearchDescription/291025?language=en) | Resident Coordinator System | Praia | Administrateur national (NO-B) | **29 déc. 2026, dernier jour** |
+| [INFORMATION SYSTEMS OFFICER](https://careers.un.org/jobSearchDescription/288163?language=en) | United Nations Conference on Trade and Development | Kinshasa | Professionnel (P-3) | 16 janv. 2027, dans 17 jours |
 
 [Retour en haut](#haut)
 
@@ -60,7 +47,7 @@ Pays : [Kenya (2)](#kenya) · [RD Congo (2)](#rd-congo) · [Cap-Vert (1)](#cap-v
 
 | Poste | Organisation | Ville | Niveau | Clôture |
 |---|---|---|---|---|
-| [Demography and Social Statistics Consultancy](https://careers.un.org/jobSearchDescription/289993?language=en) | CEA | Addis Ababa | Consultant | **30 déc. 2026, demain** |
+| [Demography and Social Statistics Consultancy](https://careers.un.org/jobSearchDescription/289993?language=en) | CEA | Addis Ababa | Consultant | **30 déc. 2026, dernier jour** |
 
 [Retour en haut](#haut)
 
@@ -72,9 +59,9 @@ Pays : [Kenya (2)](#kenya) · [RD Congo (2)](#rd-congo) · [Cap-Vert (1)](#cap-v
 ```mermaid
 xychart-beta
     title "Offres ouvertes par pays"
-    x-axis ["Kenya", "RD Congo", "Cap-Vert", "Éthiopie"]
+    x-axis ["Kenya", "RD Congo", "Éthiopie"]
     y-axis "Offres" 0 --> 3
-    bar [2, 2, 1, 1]
+    bar [2, 1, 1]
 ```
 
 ```mermaid
@@ -82,19 +69,17 @@ pie showData
     title "Offres ouvertes par organisation"
     "PNUE" : 1
     "CEA" : 1
-    "Resident Coordinator System" : 1
     "United Nations Conference on Trade and Development" : 1
-    "United Nations Organization Stabilization Mission in the Democratic Republic of Congo" : 1
     "Department for General Assembly and Conference Management – DCS Nairobi" : 1
 ```
 
 ```mermaid
 xychart-beta
     title "Évolution sur les 30 derniers jours"
-    x-axis ["30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12", "22/12", "23/12", "24/12", "25/12", "26/12", "27/12", "28/12", "29/12"]
+    x-axis ["01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12", "22/12", "23/12", "24/12", "25/12", "26/12", "27/12", "28/12", "29/12", "30/12"]
     y-axis "Offres" 0 --> 16
-    line [11, 11, 14, 14, 12, 11, 9, 8, 5, 4, 4, 8, 9, 9, 8, 10, 10, 11, 13, 15, 15, 12, 11, 11, 10, 8, 6, 6, 7, 6]
-    bar [0, 0, 5, 1, 0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 0, 2, 1, 2, 3, 2, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0]
+    line [11, 14, 14, 12, 11, 9, 8, 5, 4, 4, 8, 9, 9, 8, 10, 10, 11, 13, 15, 15, 12, 11, 11, 10, 8, 6, 6, 7, 6, 4]
+    bar [0, 5, 1, 0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 0, 2, 1, 2, 3, 2, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0]
 ```
 
 _Courbe : offres ouvertes. Barres : nouvelles offres du jour._
